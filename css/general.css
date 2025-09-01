@@ -1,0 +1,14 @@
+@font-face {
+    font-family: 'amzon font';
+    src: url(./amazon-ember-cdnfonts/Amazon\ Ember.ttf);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    z-index: 1;
+
+    text-decoration: none;
+    font-family: 'amzon font';
+}

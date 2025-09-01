@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon.com clown</title>
+
+    <!-- favicon link -->
+    <link rel="icon" href="./assets/favicon/amazon.svg" type="image/x-icon">
+
+    <!-- css links -->
+    <link rel="stylesheet" href="./css/general.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/main.css">
+
+    <!-- roboto font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="main_nav">
+                <div class="nav_left">
+                    <div class="logo_container">
+                        <img src="./assets/logo/amzonlogo.png" alt="">
+                    </div>
+                    <div class="deliverable_to">
+                        <p>Deliver to</p><span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                fill="white" class="bi bi-geo-alt" viewBox="0 0 16 16">
+                                <path
+                                    d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10" />
+                                <path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                            </svg>India</span>
+                    </div>
+                </div>
+
+                <div class="nav_fill">
+                    <div>
+                        <select name="all" id="select_all" aria-placeholder="All">
+                            <option value="home">Arts</option>
+                            <option value="home">Sports</option>
+                            <option value="home">Furniture</option>
+                            <option value="home">Games</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <input type="text" name="search" id="amazon_search" placeholder="Search Amazon">
+                    </div>
+
+                    <div class="image_submit_box">
+                        <input class="image_submit" type="image" src="./assets/logo/search.svg" alt="">
+                    </div>
+                </div>
+
+                <div class="nav_right">
+                    <div class="one">
+                        <p>EN</p>
+                    </div>
+                    <div><span>Hello, sign in</span>
+                        <p>Account & Lists</p>
+                    </div>
+                    <div><span>Returns</span>
+                        <p>& Orders</p>
+                    </div>
+                    <div><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-cart" viewBox="0 0 16 16">
+                            <path
+                                d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
+                        </svg>cart</div>
+                </div>
+            </div>
+
+            <div class="second_nav">
+                <div class="nav_left">
+                    <a href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="white" class="bi bi-list" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd"
+                                d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
+                        </svg>
+                        <p>
+                            All
+                        </p>
+                    </a>
+                </div>
+
+                <div class="nav_fill">
+                    <ul>
+                        <li>Today's Deals</li>
+                        <li>Registry</li>
+                        <li>Prime Video</li>
+                        <li>Gift Cards</li>
+                        <li>Customer Service</li>
+                        <li>Sell</li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="main_contant" class="main_contant">
+
+            <div class="hero_img_container">
+                <img src="./assets/hero_img/heroimg.jpg" width="1500px">
+            </div>
+
+            <div class="space_"></div>
+
+            <div class="amazon_para_first">
+                <div>
+                    <span class="para1">You are on amazon.com. You can also shop on Amazon India for millions of
+                        products with fast local delivery. </span> <span para2><a
+                            href="https://www.amazon.com/ref=nav_logo"> Click here to go to amazon.in </a></span>
+                </div>
+            </div>
+
+            <div class="first_contant">
+                <div class="flex_grid">
+                    <div>
+                        <div class="header">
+                            <h3>Shop for your home essentials</h3>
+                        </div>
+
+                        <div class="flex_grid_main_contant">
+                            <div class="flex_grid_main_contant_1"></div>
+                            <div class="flex_grid_main_contant_2"></div>
+                        </div>
+
+                        <div class="footer">
+                            <p>Discover more in Home</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex_grid">
+                    <div>
+                        <div class="header">
+                            <h3>Get your game on</h3>
+                        </div>
+
+                        <div class="flex_grid_main_contant">
+                            <div class="flex_grid_main_contant_1"></div>
+                            <div class="flex_grid_main_contant_2"></div>
+                        </div>
+
+                        <div class="footer">
+                            <p>Discover more in Home</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex_grid">
+                    <div>
+                        <div class="header">
+                            <h3>categories in Kitchen appliances</h3>
+                        </div>
+
+                        <div class="flex_grid_main_contant">
+                            <div class="flex_grid_main_contant_1"></div>
+                            <div class="flex_grid_main_contant_2"></div>
+                        </div>
+
+                        <div class="footer">
+                            <p>Discover more in Home</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex_grid">
+                    <div>
+                        <div class="header">
+                            <h3>New home arrivals under $50</h3>
+                        </div>
+
+                        <div class="flex_grid_main_contant">
+                            <div class="flex_grid_main_contant_1"></div>
+                            <div class="flex_grid_main_contant_2"></div>
+                        </div>
+
+                        <div class="footer">
+                            <p>Discover more in Home</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex_grid">
+                    <div>
+                        <div class="header">
+                            <h3>Shop Fashion for less</h3>
+                        </div>
+
+                        <div class="flex_grid_main_contant">
+                            <div class="flex_grid_main_contant_1"></div>
+                            <div class="flex_grid_main_contant_2"></div>
+                        </div>
+
+                        <div class="footer">
+                            <p>Discover more in Home</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex_grid">
+                    <div>
+                        <div class="header">
+                            <h3>Toys under $25</h3>
+                        </div>
+
+                        <div class="flex_grid_main_contant">
+                            <div class="flex_grid_main_contant_1"></div>
+                            <div class="flex_grid_main_contant_2"></div>
+                        </div>
+
+                        <div class="footer">
+                            <p>Discover more in Home</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex_grid">
+                    <div>
+                        <div class="header">
+                            <h3>Gifts for Dad under $25</h3>
+                        </div>
+
+                        <div class="flex_grid_main_contant">
+                            <div class="flex_grid_main_contant_1"></div>
+                            <div class="flex_grid_main_contant_2"></div>
+                        </div>
+
+                        <div class="footer">
+                            <p>Discover more in Home</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex_grid">
+                    <div>
+                        <div class="header">
+                            <h3>Refresh your space</h3>
+                        </div>
+
+                        <div class="flex_grid_main_contant">
+                            <div class="flex_grid_main_contant_1"></div>
+                            <div class="flex_grid_main_contant_2"></div>
+                        </div>
+
+                        <div class="footer">
+                            <p>Discover more in Home</p>
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
